@@ -314,6 +314,10 @@ inside that person's member-links div:
 <img loading="lazy" decoding="async" src="members/images/lab_nov2026.jpg" alt="Lab members around a long table at Barstronomi, November 2026">
 <figcaption>11 Nov 2026 · Barstronomi!</figcaption>
 </figure>
+<figure>
+<img loading="lazy" decoding="async" src="members/images/lab_dec2026.jpg" alt="Lab members around a long table at the julbord at Rådhuskällaren in Malmö, December 2026">
+<figcaption>1 Dec 2026 · Julbord at Rådhuskällaren, Malmö</figcaption>
+</figure>
 </div>
 <div class="lab-life-nav">
 <button type="button" class="lab-life-prev" aria-label="Previous photo"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
