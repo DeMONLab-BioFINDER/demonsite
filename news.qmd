@@ -110,6 +110,12 @@ news:
     link: https://www.biswasfamilyfoundation.org/science/fast-grants
     link_text: Read about the grants
 
+  - title: "DeMON Lab at EU-MIND 2026"
+    date: "Sep 2026"
+    category: Conferences
+    text: "Jacob Vogel was a host at EU-MIND in Barcelona, Spain, September 22-24, where Jonathan Rittmo
+      and Zoe Ruoyi Zhao presented posters."
+
   - title: "DeMON Lab at OHBM 2026"
     date: "Jun 2026"
     category: Conferences
@@ -174,24 +180,19 @@ news:
     link: https://doi.org/10.1038/s41591-026-04303-y
     link_text: Read the paper
 
-  - title: "Team photo at AD/PD 2026"
-    date: "Mar 2026"
-    category: Conferences
-    photos:
-      - {src: images/news/adpd2026_team.jpg, alt: "Eight members of the DeMON Lab standing together on a concrete staircase at AD/PD 2026, wearing conference lanyards"}
-    focus: "50% 20%"
-    text: "Part of the DeMON Lab team on the stairs at AD/PD 2026 in Copenhagen."
-
   - title: "DeMON Lab at AD/PD 2026"
     date: "Mar 2026"
     category: Conferences
     photos:
+      - {src: images/news/adpd2026_team.jpg, alt: "Eight members of the DeMON Lab standing together on a concrete staircase at AD/PD 2026, wearing conference lanyards"}
       - {src: images/news/adpd2026_jonathan_talk.jpg, alt: "Jonathan Rittmo on stage at AD/PD 2026 with his title slide"}
       - {src: images/news/adpd2026_jonathan_thanks.jpg, alt: "Jonathan Rittmo on stage at AD/PD 2026 with his acknowledgements slide"}
       - {src: images/news/adpd2026_lijun_talk.jpg, alt: "Announcement of Lijun An's talk at AD/PD 2026"}
-    text: "Lijun An and Jonathan Rittmo gave talks at AD/PD 2026 in Copenhagen: Lijun on the AI-based
-      diagnostic potential of plasma proteomics across 17,187 people, and Jonathan on how age and
-      Alzheimer's disease affect functional connectivity along separate axes of brain organization."
+    focus: "50% 20%"
+    text: "Part of the DeMON Lab team went to AD/PD 2026 in Copenhagen. Lijun An and Jonathan Rittmo
+      gave talks: Lijun on the AI-based diagnostic potential of plasma proteomics across 17,187
+      people, and Jonathan on how age and Alzheimer's disease affect functional connectivity along
+      separate axes of brain organization."
 
   - title: "DeMON Lab at AAIC 2025"
     date: "Jul 2025"
