@@ -113,6 +113,9 @@ news:
   - title: "DeMON Lab at EU-MIND 2026"
     date: "Sep 2026"
     category: Conferences
+    focus: "50% 45%"
+    photos:
+      - {src: images/news/eumind2026.jpg, alt: "A DeMON Lab member shaking hands with a conference organiser at the podium, in front of the EU, Catalan and university flags at EU-MIND 2026 in Barcelona"}
     text: "Jacob Vogel was a host at EU-MIND in Barcelona, Spain, September 22-24, where Jonathan Rittmo
       and Zoe Ruoyi Zhao presented posters."
 
