@@ -115,9 +115,17 @@ news:
     category: Conferences
     focus: "50% 45%"
     photos:
-      - {src: images/news/eumind2026.jpg, alt: "A DeMON Lab member shaking hands with a conference organiser at the podium, in front of the EU, Catalan and university flags at EU-MIND 2026 in Barcelona"}
+      - {src: images/news/eumind2026.jpg, alt: "Zoe Ruoyi Zhao shaking hands with a conference organiser at the podium, in front of the EU, Catalan and university flags at EU-MIND 2026 in Barcelona"}
     text: "Jacob Vogel was a host at EU-MIND in Barcelona, Spain, September 22-24, where Jonathan Rittmo
-      and Zoe Ruoyi Zhao presented posters."
+      and Zoe Ruoyi Zhao presented posters. Ruoyi won the poster award!"
+
+  - title: "Zoe Ruoyi Zhao wins the poster award at EU-MIND 2026"
+    date: "Sep 2026"
+    category: Awards
+    focus: "50% 45%"
+    photos:
+      - {src: images/news/eumind2026.jpg, alt: "Zoe Ruoyi Zhao shaking hands with a conference organiser at the podium while receiving the poster award at EU-MIND 2026 in Barcelona"}
+    text: "Zoe Ruoyi Zhao won the poster award at EU-MIND 2026 in Barcelona. Congratulations, Ruoyi!"
 
   - title: "DeMON Lab at OHBM 2026"
     date: "Jun 2026"
