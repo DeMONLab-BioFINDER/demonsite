@@ -122,6 +122,7 @@ news:
   - title: "Zoe Ruoyi Zhao wins the poster award at EU-MIND 2026"
     date: "Sep 2026"
     category: Awards
+    home: true
     focus: "50% 45%"
     photos:
       - {src: images/news/eumind2026.jpg, alt: "Zoe Ruoyi Zhao shaking hands with a conference organiser at the podium while receiving the poster award at EU-MIND 2026 in Barcelona"}
@@ -259,6 +260,20 @@ news:
 # See README.md ("Openings") for what each field means.
 # ---------------------------------------------------------------------------
 openings:
+  - title: "Project Assistant to the Neurodegenerative Research Group"
+    type: "Project assistant, full time, fixed term (under 12 months)"
+    location: "Biomedical Centre (BMC), Lund"
+    start: "1 February 2027, or as agreed"
+    deadline: 2027-01-13
+    reference: "PA2026/3663"
+    summary: >
+      Join our epilepsy project on synthetic 7T MRI images generated from standard 3T
+      scans. You will process clinical MRI data, develop deep learning models further,
+      check image quality and help clinicians prepare the evaluation. We are looking for
+      someone with a master's degree in a relevant field, fluent Python, and experience
+      with neuroimaging data and deep learning.
+    contact: Jacob Vogel
+    link: "https://lu.varbi.com/en/what:job/jobID:1000659/"
   - title: "Postdoctoral Researcher in Neurodegenerative Disease Neuroimaging"
     type: "Postdoc, full time, fixed term (2 years)"
     location: "Biomedical Centre (BMC), Lund"
