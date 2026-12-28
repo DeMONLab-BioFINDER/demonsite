@@ -101,10 +101,23 @@ pub_data_org <- pub_data_org |> filter(Date > filt_year, main_auth)
 # with papers missing.
 orcid_id <- "0000-0001-6394-9940"
 
-read_json_url <- function(u) {
-  jsonlite::fromJSON(paste(readLines(url(u, headers = c(Accept = "application/json")), warn = FALSE),
-                           collapse = ""),
+# A busy or rate-limited server (this happens on GitHub's computers) is tried
+# again a few times, waiting a little longer each time. If it still fails, the
+# build stops, as described above.
+read_json_once <- function(u) {
+  con <- url(u, headers = c(Accept = "application/json"))
+  on.exit(close(con))
+  jsonlite::fromJSON(paste(readLines(con, warn = FALSE), collapse = ""),
                      simplifyVector = FALSE)
+}
+
+read_json_url <- function(u, tries = 4) {
+  for (attempt in seq_len(tries)) {
+    result <- tryCatch(suppressWarnings(read_json_once(u)), error = function(e) e)
+    if (!inherits(result, "error")) return(result)
+    if (attempt < tries) Sys.sleep(10 * attempt)
+  }
+  stop("Could not read ", u, ": ", conditionMessage(result), call. = FALSE)
 }
 
 orcid_works <- read_json_url(paste0("https://pub.orcid.org/v3.0/", orcid_id, "/works"))$group
