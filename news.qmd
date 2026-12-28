@@ -122,7 +122,6 @@ news:
   - title: "Zoe Ruoyi Zhao wins the poster award at EU-MIND 2026"
     date: "Sep 2026"
     category: Awards
-    home: true
     focus: "50% 45%"
     photos:
       - {src: images/news/eumind2026.jpg, alt: "Zoe Ruoyi Zhao shaking hands with a conference organiser at the podium while receiving the poster award at EU-MIND 2026 in Barcelona"}
